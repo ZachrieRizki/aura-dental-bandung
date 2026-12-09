@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura Dental Studio — Klinik Gigi & Estetika Bandung</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark" aria-hidden="true">✦</span>
+        <span>Aura Dental</span>
+      </a>
+      <nav class="nav">
+        <a href="#layanan">Layanan</a>
+        <a href="#estimasi">Estimasi Biaya</a>
+        <a href="#dokter">Dokter</a>
+        <a href="#reservasi" class="btn btn-primary btn-sm">Booking Jadwal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">KLINIK GIGI ESTETIKA · BANDUNG</span>
+          <h1>Senyum sehat &amp; alami dengan perawatan yang tenang.</h1>
+          <p class="lead">
+            Ditangani langsung oleh dokter gigi berpengalaman dengan peralatan digital modern,
+            ruang perawatan nyaman, serta transparansi biaya sejak awal konsultasi.
+          </p>
+          <div class="hero-actions">
+            <a href="#reservasi" class="btn btn-primary">Konsultasi &amp; Booking</a>
+            <a href="#estimasi" class="btn btn-outline">Hitung Estimasi Biaya</a>
+          </div>
+          <div class="trust-row">
+            <div><strong>4.9/5</strong><span>Rating Pasien</span></div>
+            <div><strong>12+</strong><span>Layanan Estetika</span></div>
+            <div><strong>09.00–20.00</strong><span>Buka Setiap Hari</span></div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <span class="pill">PAIN-FREE APPROACH</span>
+            <h2>Smile Check-Up &amp; Digital Scan</h2>
+            <p>Pemeriksaan menyeluruh + foto intraoral digital untuk memetakan rencana perawatan terbaik.</p>
+          </div>
+          <div class="hero-card-list">
+            <div class="check-item"><span>✓</span> Konsultasi langsung bersama dokter</div>
+            <div class="check-item"><span>✓</span> Rencana perawatan &amp; estimasi transparan</div>
+            <div class="check-item"><span>✓</span> Ruang steril berstandar medis</div>
+          </div>
+          <a href="#reservasi" class="btn btn-light btn-full">Jadwalkan Pemeriksaan →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="layanan" class="section section-tint">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">PERAWATAN UNGGULAN</span>
+          <h2>Layanan Kesehatan &amp; Estetika Gigi</h2>
+        </div>
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <section id="estimasi" class="section">
+      <div class="container estimator-grid">
+        <div>
+          <span class="eyebrow">SIMULASI TRANSPARAN</span>
+          <h2>Kalkulator Estimasi Perawatan</h2>
+          <p class="muted">
+            Pilih satu atau lebih perawatan di sebelah kanan untuk melihat perkiraan total biaya dan
+            estimasi durasi kunjungan di klinik.
+          </p>
+          <div class="estimate-summary">
+            <div class="summary-row">
+              <span>Perawatan Dipilih</span>
+              <strong id="selected-count">0 layanan</strong>
+            </div>
+            <div class="summary-row">
+              <span>Perkiraan Durasi</span>
+              <strong id="selected-duration">0 menit</strong>
+            </div>
+            <div class="summary-total">
+              <span>Estimasi Total</span>
+              <strong id="selected-total">Rp 0</strong>
+            </div>
+            <a href="#reservasi" class="btn btn-primary btn-full">Lanjut Booking Jadwal</a>
+          </div>
+        </div>
+
+        <div class="estimator-list" id="estimator-list"></div>
+      </div>
+    </section>
+
+    <section id="dokter" class="section section-tint">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">TIM MEDIS</span>
+          <h2>Dokter Gigi Berpengalaman</h2>
+        </div>
+        <div class="doctors-grid" id="doctors-grid"></div>
+      </div>
+    </section>
+
+    <section id="reservasi" class="section">
+      <div class="container booking-wrap">
+        <div class="booking-card">
+          <span class="eyebrow">ONLINE RESERVATION</span>
+          <h2>Buat Janji Kunjungan</h2>
+          <p class="muted">Jl. Riau (LLRE Martadinata) No. 82, Bandung · WhatsApp 0895-4226-84435</p>
+
+          <form id="booking-form" class="booking-form">
+            <div class="field">
+              <label for="patient-name">Nama Pasien</label>
+              <input id="patient-name" type="text" required placeholder="cth. Rina Wijaya" />
+            </div>
+            <div class="field">
+              <label for="patient-phone">Nomor WhatsApp</label>
+              <input id="patient-phone" type="tel" required placeholder="08xxxxxxxxxx" />
+            </div>
+            <div class="field">
+              <label for="visit-date">Tanggal Kunjungan</label>
+              <input id="visit-date" type="date" required />
+            </div>
+            <div class="field">
+              <label for="visit-service">Keluhan / Layanan Utama</label>
+              <select id="visit-service">
+                <option>Scaling &amp; Polishing</option>
+                <option>Bleaching / Whitening</option>
+                <option>Veneer Estetika</option>
+                <option>Clear Aligner / Behel</option>
+                <option>Konsultasi Umum</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Kirim Permintaan Jadwal</button>
+          </form>
+          <div id="booking-result" class="booking-result" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Aura Dental Studio Bandung</span>
+      <span>Jl. Riau No. 82, Kota Bandung</span>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
